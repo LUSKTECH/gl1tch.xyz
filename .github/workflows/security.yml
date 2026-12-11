@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 0
 
       - id: betterleaks
-        uses: dortort/betterleaks-action@a7fd234802174258836b901156ac35c5d692990c # v0.2.0
+        uses: dortort/betterleaks-action@d3e841507264cb7b91d2afbb410417ab06c16c12 # v0.3.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           report-format: sarif
