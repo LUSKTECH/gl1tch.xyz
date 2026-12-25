@@ -28,7 +28,7 @@
     "@astrojs/check": "0.9.12",
     "@netlify/functions": "7.1.0",
     "@types/node": "26.6.12",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "overrides": {
     "@opentelemetry/core": "^2.8.0",
